@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 256" width="1120" height="256" role="img" aria-labelledby="title desc">
+  <title id="title">Denis Britcov</title>
+  <desc id="desc">Unity game development and manual game QA</desc>
+  <defs>
+    <linearGradient id="night" x1="0" x2="1" y1="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0d1423"/>
+      <stop offset="1" stop-color="#15223d"/>
+    </linearGradient>
+    <linearGradient id="trace" x1="0" x2="1" y1="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#afecee"/>
+      <stop offset="1" stop-color="#8b98f8"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" x2="1" y1="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#253a58"/>
+      <stop offset="1" stop-color="#151c38"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0v24" fill="none" stroke="#4e6687" stroke-opacity=".26"/>
+    </pattern>
+    <clipPath id="bounds"><rect width="1120" height="256" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <path d="M0 0h1120v256H0z" fill="url(#night)"/>
+    <path d="M602 0h518v256H602z" fill="url(#grid)"/>
+    <path d="M584 256 730 0H603L455 256Z" fill="#0d1729" opacity=".56"/>
+    <path d="M669 26h137m196 204h88" stroke="#5e7499" stroke-opacity=".52"/>
+    <path d="M606 187h75l33-32h63m189-34h49l30-30h42M653 220h52l22-22h49" fill="none" stroke="#86cacc" stroke-opacity=".43" stroke-width="1.5"/>
+    <circle cx="606" cy="187" r="4" fill="#a5dfdf"/>
+    <circle cx="1087" cy="91" r="4" fill="#a5dfdf"/>
+    <circle cx="653" cy="220" r="3" fill="#747dee"/>
+    <g transform="translate(863 125)" stroke-linejoin="round">
+      <circle r="104" fill="#192945" fill-opacity=".4" stroke="#5d79a4" stroke-opacity=".48" stroke-dasharray="3 8"/>
+      <path d="M0-93 80-47 80 47 0 93-80 47-80-47z" fill="#242e57" stroke="#6173ac" stroke-opacity=".56"/>
+      <path d="M0-68 59-34 59 34 0 68-59 34-59-34z" fill="url(#face)" stroke="url(#trace)" stroke-width="2.5"/>
+      <path d="M0-68 59-34 0 0-59-34z" fill="#334f69" stroke="url(#trace)" stroke-width="1.8"/>
+      <path d="M0 0v68m-59-102L0 0l59-34" fill="none" stroke="url(#trace)" stroke-width="2"/>
+      <path d="M-37-3v21m-10-16 20 11" fill="none" stroke="#c4f4ee" stroke-linecap="round" stroke-width="3.5"/>
+      <ellipse cx="27" cy="21" rx="4" ry="4" fill="#9eaaf9"/>
+      <ellipse cx="42" cy="12" rx="4" ry="4" fill="#abebec"/>
+    </g>
+    <path d="M60 58h34" stroke="#a8ece5" stroke-width="3" stroke-linecap="round"/>
+    <text x="59" y="133" fill="#f3f8ff" font-family="Segoe UI, system-ui, sans-serif" font-size="63" font-weight="700" letter-spacing="-1.8">Denis Britcov</text>
+    <text x="61" y="177" fill="#b1e4e4" font-family="Segoe UI, system-ui, sans-serif" font-size="20" font-weight="600" letter-spacing="2.2">UNITY GAME DEVELOPER / GAME TESTER</text>
+  </g>
+  <rect x=".5" y=".5" width="1119" height="255" rx="17.5" fill="none" stroke="#476180" stroke-opacity=".65"/>
+</svg>
